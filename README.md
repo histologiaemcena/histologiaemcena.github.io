@@ -9,5 +9,5 @@ Este repositório contém apenas o site pronto (gerado). Os arquivos de trabalho
 geram o site ficam na pasta de desenvolvimento do projeto (`02_desenvolvimento`): para atualizar,
 rode `extrair_catalogacao.py` e `construir_site.py` e envie aqui o conteúdo de `03_publicacao`.
 
-Imagens de uso educacional, com citação da fonte. Uso comercial não permitido.
+Conteúdo (imagens e textos) sob a licença Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 Internacional (CC BY-NC-ND 4.0): https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br
 Fontes Lilita One e Nunito sob SIL Open Font License 1.1.

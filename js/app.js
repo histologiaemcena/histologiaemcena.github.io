@@ -89,8 +89,10 @@
   const minis = [...document.querySelectorAll('.miniaturas button')];
   let atual = 0;
 
+  const baixar = document.querySelector('[data-baixar]');
   const mostrar = (i, foco) => {
     atual = (i + cenas.length) % cenas.length;
+    if (baixar) { const im = cenas[atual].querySelector('img'); baixar.href = im.dataset.grande || im.src; }
     cenas.forEach((c, k) => c.classList.toggle('ativa', k === atual));
     minis.forEach((m, k) => m.setAttribute('aria-current', k === atual));
     history.replaceState(null, '', '#imagem-' + (atual + 1));
