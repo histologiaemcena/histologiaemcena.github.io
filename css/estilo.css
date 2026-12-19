@@ -222,6 +222,7 @@ h1, .titulo { text-transform: uppercase; color: var(--acento); }
 .quadro img { width: 100%; height: auto; }
 .quadro svg.marcas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .marcas line { stroke: #fff; stroke-width: 3.2; stroke-linecap: round; filter: drop-shadow(0 0 2px rgba(0,0,0,.55)); }
+.marcas line.tracejada { stroke-dasharray: 11 9; stroke-linecap: butt; }
 .marcas circle { fill: #fff; stroke: var(--grafite); stroke-width: 2; }
 .marcas rect { fill: #fff; stroke: none; }
 .marcas text { font: 800 30px var(--texto); fill: var(--grafite); dominant-baseline: central; text-anchor: middle; }
@@ -433,3 +434,5 @@ abbr.sig[data-termo=""]::after { display: none; }
 .licenca .nao { border-top: 6px solid #B8433A; } .licenca .nao h3 { color: #93342C; }
 .licenca .baixar { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; margin: 1.2rem 0 .3rem; }
 .licenca .baixar .dica { margin: 0; }
+.onde a.pato, .tabela-siglas a.pato { color: var(--roxo-tinta); font-weight: 800; }
+.tag-pato { color: var(--roxo-tinta); }
